@@ -18,14 +18,14 @@ menyatukannya ke dalam benda yang sudah dipakai tiap hari: jam tangan.
 
 ## Tahap 1: Stiker NFC 10×20 mm (137 byte)
 - Lokasi: celah antara badan jam dan bagian belakang keypad kalkulator
-- Hasil: terbaca stabil, jarak baca ~ X cm (isi sesuai hasil ukurmu)
-- Dokumentasi: [docs/tahap-1-stiker-ntag.md](docs/tahap-1-stiker-ntag.md)
+- Hasil: terbaca stabil, jarak baca ~ 1,5 cm
+- Dokumentasi: 
 
 ## Tahap 2: Chip Kartu E-Money
 - Rencana: ekstraksi modul chip dan kumparan dari kartu e-money,
   pindahkan ke dalam jam
 - Tantangan: ukuran kumparan, detuning, pelindung logam (ferit)
-- Dokumentasi: [docs/tahap-2-ekstrak-emoney.md](docs/tahap-2-ekstrak-emoney.md)
+- Dokumentasi: 
 
 ## Bahan & Alat
 | Item | Keterangan |
@@ -49,8 +49,8 @@ menyatukannya ke dalam benda yang sudah dipakai tiap hari: jam tangan.
 - Tidak ada upaya menduplikasi atau menembus sistem pembayaran.
 
 ## Kredit & Referensi
-- Ide implan NFC di CA53W: channel YouTube DIJAMIN
-- Teknik ekstraksi chip e-money: channel YouTube DECOMB
+- Ide implan NFC di CA53W: channel YouTube dijamin https://www.youtube.com/@dijamin
+- Teknik ekstraksi chip e-money: channel YouTube decomb https://www.youtube.com/@decomb
 
 ## Lisensi
 CC BY 4.0
